@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Palacio del Inka | Carta de Menú</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root{--accent:#7a1f1f;--accent2:#b98c2f;--bg:#ffffff;--soft:#f8f6f2;--text:#1f1f1f}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--text);padding-top:72px;position:relative}
+    .navbar{backdrop-filter:saturate(180%) blur(10px);background:rgba(255,255,255,.94)!important;border-bottom:1px solid rgba(0,0,0,.06)}
+    .hero{background:linear-gradient(135deg,rgba(255,255,255,.94),rgba(248,246,242,.88)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;min-height:72vh;display:flex;align-items:center}
+    .hero-badge{background:rgba(122,31,31,.09);color:var(--accent);border:1px solid rgba(122,31,31,.15)}
+    .section-pad{padding:4.5rem 0}
+    .section-title{letter-spacing:.3px}
+    .menu-card{border:0;box-shadow:0 10px 30px rgba(0,0,0,.06);transition:.25s ease;border-radius:1rem}
+    .menu-card:hover{transform:translateY(-3px)}
+    .price{white-space:nowrap;font-weight:700;color:var(--accent);text-align:right;min-width:84px}
+    .item-row{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:.45rem 0;border-bottom:1px dashed rgba(0,0,0,.08)}
+    .item-row:last-child{border-bottom:0}
+    .item-meta{font-size:.92rem;color:#666}
+    .panel-soft{background:var(--soft);border:1px solid rgba(0,0,0,.05);border-radius:1rem}
+    .carousel img{object-fit:cover;height:320px}
+    .footer{background:#171717;color:#f5f5f5}
+    .footer a{color:#fff;text-decoration:none}
+    .floating-whatsapp{position:fixed;right:16px;bottom:18px;z-index:1080;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.35)}
+    .nav-link.active{font-weight:700;color:var(--accent)!important}
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="110" tabindex="0">
+<nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#top">PALACIO DEL INKA</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#menu-palacio">Menú Palacio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#a-la-carta">Platos a la Carta</a></li>
+        <li class="nav-item"><a class="nav-link" href="#bebidas">Bebidas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#especial">Especial</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header id="top" class="hero">
+  <div class="container py-5">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <span class="badge hero-badge rounded-pill mb-3 px-3 py-2">Restaurant Panorámico · Cusco</span>
+        <h1 class="display-5 fw-bold mb-3">Palacio del Inka</h1>
+        <p class="lead mb-4">Una carta elegante, móvil y fácil de explorar para descubrir platos, bebidas y especialidades con rapidez.</p>
+        <div class="d-flex gap-2 flex-wrap">
+          <a href="#menu-palacio" class="btn btn-dark btn-lg">Ver menú</a>
+          <a href="tel:+51984727810" class="btn btn-outline-dark btn-lg">Reservar ahora</a>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div id="heroCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Restaurante"></div>
+            <div class="carousel-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Platos"></div>
+            <div class="carousel-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" class="d-block w-100" alt="Mesa servida"></div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <section id="menu-palacio" class="section-pad">
+    <div class="d-flex justify-content-between align-items-end mb-3"><h2 class="section-title fw-bold mb-0">Menú Palacio del Inka</h2><span class="badge text-bg-dark fs-6">S/ 40.00</span></div>
+    <div class="row g-4">
+      <div class="col-lg-7"><div class="card menu-card h-100"><div class="card-body">
+        <h5 class="card-title mb-3">Contenido del menú</h5>
+        <div class="item-row"><div><strong>Entradas</strong><div class="item-meta">Chairo, palta natural, papa a la huancaína, palta a la vinagreta, salpicón de pollo</div></div><div class="price">Extras S/ 20.00</div></div>
+        <div class="item-row"><div><strong>Platos de fondo</strong><div class="item-meta">Chicharrón de cerdo, trucha frita, pollo a la plancha, omelet de verduras, milanesa de pollo, lomo saltado</div></div><div class="price">Incluidos</div></div>
+        <div class="item-row"><div><strong>Postres</strong><div class="item-meta">Copa de helado, durazno al jugo</div></div><div class="price">Helado especial S/ 10.00</div></div>
+        <div class="item-row"><div><strong>Menú infantil</strong><div class="item-meta">Nuggets de pollo, milanesa de pollo</div></div><div class="price">S/ 25.00</div></div>
+      </div></div></div>
+      <div class="col-lg-5"><div class="panel-soft p-3 h-100">
+        <div class="accordion" id="accMenu">
+          <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#acc1">Detalles del menú</button></h2><div id="acc1" class="accordion-collapse collapse show" data-bs-parent="#accMenu"><div class="accordion-body">Un formato compacto con precio fijo, opciones para niños y una estructura ideal para móviles.</div></div></div>
+          <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#acc2">Notas de servicio</button></h2><div id="acc2" class="accordion-collapse collapse" data-bs-parent="#accMenu"><div class="accordion-body">Todas las bebidas traídas por los clientes pagan descorchaje, sujeto a consulta previa.</div></div></div>
+        </div>
+      </div></div>
+    </div>
+  </section>
+  <section id="a-la-carta" class="section-pad bg-light rounded-4 px-3 px-md-4">
+    <div class="d-flex justify-content-between align-items-end mb-3"><h2 class="section-title fw-bold mb-0">Platos a la Carta</h2><span class="badge text-bg-warning">Incluye Pisco Sour, Mote con Queso y Chairo</span></div>
+    <div class="row g-3">
+      <div class="col-12 col-lg-4"><div class="card menu-card h-100"><div class="card-body"><span class="badge text-bg-primary mb-2">Pollo</span><div class="item-row"><span>Pollo con Champiñones</span><span class="price">S/ 45.00</span></div><div class="item-row"><span>Cordón Bleu de Pollo</span><span class="price">S/ 48.00</span></div><div class="item-row"><span>Suprema de Pollo</span><span class="price">S/ 40.00</span></div><div class="item-row"><span>Brocheta mixta</span><span class="price">S/ 50.00</span></div><div class="item-row"><span>Tallarín Saltado de Pollo</span><span class="price">S/ 40.00</span></div><div class="item-row"><span>Chicharrón de Pollo</span><span class="price">S/ 40.00</span></div></div></div></div>
+      <div class="col-12 col-lg-4"><div class="card menu-card h-100"><div class="card-body"><span class="badge text-bg-success mb-2">Pescado</span><div class="item-row"><span>Trucha con Champiñones</span><span class="price">S/ 45.00</span></div><div class="item-row"><span>Chicharrón de Trucha</span><span class="price">S/ 40.00</span></div><div class="item-row"><span>Ceviche de Trucha</span><span class="price">S/ 40.00</span></div><div class="item-row"><span>Trucha Palacio del Inka</span><span class="price">S/ 48.00</span></div></div></div></div>
+      <div class="col-12 col-lg-4"><div class="card menu-card h-100"><div class="card-body"><span class="badge text-bg-danger mb-2">Carne y sopas</span><div class="item-row"><span>Lomo Palacio del Inka</span><span class="price">S/ 50.00</span></div><div class="item-row"><span>Cordon Bleu de Lomo</span><span class="price">S/ 50.00</span></div><div class="item-row"><span>Tallarín saltado de lomo</span><span class="price">S/ 50.00</span></div><div class="item-row"><span>Lechón</span><span class="price">S/ 45.00</span></div><div class="item-row"><span>Lomo americano</span><span class="price">S/ 50.00</span></div><div class="item-row"><span>Bisteck montado</span><span class="price">S/ 45.00</span></div><div class="item-row"><span>Chairo y sopas</span><span class="price">S/ 20.00</span></div></div></div></div>
+    </div>
+  </section>
+  <section id="bebidas" class="section-pad">
+    <div class="d-flex justify-content-between align-items-end mb-3"><h2 class="section-title fw-bold mb-0">Bebidas</h2><span class="badge text-bg-secondary">Bebidas y cócteles</span></div>
+    <div class="row g-3">
+      <div class="col-lg-7"><div class="card menu-card h-100"><div class="card-body">
+        <div class="row g-3"><div class="col-md-6"><div class="item-row"><span>Cerveza 620 ml</span><span class="price">S/ 12.00</span></div><div class="item-row"><span>Coca Cola 1 L</span><span class="price">S/ 10.00</span></div><div class="item-row"><span>Inka Cola 1 L</span><span class="price">S/ 10.00</span></div><div class="item-row"><span>Agua 500 ml</span><span class="price">S/ 5.00</span></div><div class="item-row"><span>Limonada</span><span class="price">S/ 12.00</span></div><div class="item-row"><span>Chicha Morada 1 L</span><span class="price">S/ 12.00</span></div></div><div class="col-md-6"><div class="item-row"><span>Mate de coca / hierbas</span><span class="price">S/ 5.00</span></div><div class="item-row"><span>Café</span><span class="price">S/ 5.00</span></div><div class="item-row"><span>Jugo de naranja</span><span class="price">S/ 10.00</span></div><div class="item-row"><span>Jugo de papaya</span><span class="price">S/ 10.00</span></div><div class="item-row"><span>Jugo de piña</span><span class="price">S/ 10.00</span></div><div class="item-row"><span>Pisco Sour</span><span class="price">S/ 15.00 / 12.00</span></div></div></div>
+      </div></div></div>
+      <div class="col-lg-5"><div class="panel-soft p-4 h-100"><h5 class="fw-bold">Recomendado</h5><p class="mb-3">Combina el menú con un Pisco Sour o una Chicha Morada bien fría para una experiencia más completa.</p><button class="btn btn-dark w-100" data-bs-toggle="modal" data-bs-target="#drinkModal">Ver información</button></div></div>
+    </div>
+  </section>
+  <section id="especial" class="section-pad bg-light rounded-4 px-3 px-md-4 mb-4">
+    <div class="d-flex justify-content-between align-items-end mb-3"><h2 class="section-title fw-bold mb-0">Especial (Previo Pedido)</h2><span class="badge text-bg-danger">Reserva anticipada</span></div>
+    <div class="row g-3">
+      <div class="col-md-6"><div class="card menu-card h-100"><div class="card-body"><div class="item-row"><span><strong>Chiri Uchu</strong> <span class="badge text-bg-warning ms-2">Especialidad</span></span><span class="price">S/ 50.00</span></div><p class="mb-0 text-muted">Plato tradicional cusqueño, disponible previa coordinación.</p></div></div></div>
+      <div class="col-md-6"><div class="card menu-card h-100"><div class="card-body"><div class="item-row"><span><strong>Cuy al horno</strong> <span class="badge text-bg-warning ms-2">Especialidad</span></span><span class="price">S/ 70.00</span></div><p class="mb-0 text-muted">Una opción especial para pedidos programados con antelación.</p></div></div></div>
+    </div>
+  </section>
+</main>
+<footer class="footer pt-4 pb-5">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+      <div class="col-lg-4"><h5 class="fw-bold">Palacio del Inka</h5><p class="mb-2">Restaurant Panorámico</p><p class="mb-2">Av. Circunvalación Z-10 (camino a Saqsayhuaman), Cusco, Peru, 08003.</p><p class="mb-0">Abre todos los días de 9:00 a. m. a 5:00 p. m.</p></div>
+      <div class="col-lg-4"><h5 class="fw-bold">Contacto</h5><div class="d-grid gap-2"><a class="btn btn-outline-light" href="tel:+51984727810">Llamar: +51 984 727 810</a><a class="btn btn-outline-light" href="https://wa.me/51984727810" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-outline-light" href="https://maps.google.com/?q=Av.%20Circunvalaci%C3%B3n%20Z-10%20Saqsayhuaman%20Cusco" target="_blank" rel="noopener">Mapa de ubicación</a></div></div>
+      <div class="col-lg-4"><h5 class="fw-bold">Redes sociales</h5><a class="btn btn-primary w-100 mb-3" href="https://www.facebook.com/people/Palacio-del-Inka-Restaurant-Panor%C3%A1mico-en-Cusco/61570066451918/" target="_blank" rel="noopener"><i class="bi bi-facebook me-2"></i>Facebook oficial</a><small>Nota: bebidas traídas por clientes pagan descorchaje, consultar antes de abrir.</small></div>
+    </div>
+  </div>
+</footer>
+<a class="floating-whatsapp btn btn-success" href="https://wa.me/51984727810" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp fs-3"></i></a>
+<div class="modal fade" id="drinkModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h5 class="modal-title">Información de bebidas</h5><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><p class="mb-0">Los precios están alineados a la derecha para facilitar la lectura rápida en móvil. El servicio de descorchaje debe consultarse antes de abrir bebidas traídas por el cliente.</p></div><div class="modal-footer"><button class="btn btn-dark" data-bs-dismiss="modal">Cerrar</button></div></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
